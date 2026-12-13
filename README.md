@@ -13,8 +13,8 @@ Python (Pandas, NumPy, scikit-learn, PyTorch, FastAPI) · SQL · PostgreSQL · P
 - Coming soon: an automated bank reconciliation demo, built with synthetic data.
 
 ## Now
-- Building a B2B financial reconciliation platform (early development).
-- Learning from technical books and turning them into short videos. Learning English in public.
+- Building **P A C I O L I**, a B2B platform for automated financial reconciliation, starting with Ecuador. It is in early development: I'm working on the data ingestion layer first.
+- Learning from technical books and turning them into short videos. Learning English and German in public.
 
 ## Contact
 [LinkedIn](https://linkedin.com/in/fabricio-pilatasig-76898a2a8) · fabriciopilatasig@gmail.com
