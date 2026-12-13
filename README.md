@@ -1,16 +1,20 @@
-## Hi there 👋
+# Fabricio Pilatasig
 
-<!--
-**Fabrizio1106/Fabrizio1106** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Finance + Data Engineer based in Quito, Ecuador.
 
-Here are some ideas to get you started:
+I turn manual finance work into automated, reliable data pipelines. 5+ years in corporate treasury, self-taught in Python, SQL and data engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools
+Python (Pandas, NumPy, scikit-learn, PyTorch, FastAPI) · SQL · PostgreSQL · Power BI · Docker · Git · SAP
+
+## Projects
+- **[Cassandra Forecast](https://github.com/Fabrizio1106/Cassandra_forecast)**: bank income forecasting with an ensemble of SARIMA, Prophet, XGBoost and LSTM, served by a FastAPI ML engine.
+- **[ENEMDU Analysis](https://github.com/Fabrizio1106/ENEMDU-analysis)**: statistical analysis of Ecuador's national employment survey, with Power BI.
+- Coming soon: an automated bank reconciliation demo, built with synthetic data.
+
+## Now
+- Building a B2B financial reconciliation platform (early development).
+- Learning from technical books and turning them into short videos. Learning English in public.
+
+## Contact
+[LinkedIn](https://linkedin.com/in/fabricio-pilatasig-76898a2a8) · fabriciopilatasig@gmail.com
